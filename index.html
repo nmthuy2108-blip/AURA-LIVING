@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AURA LIVING - Nội Thất Cao Cấp</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Poppins&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header id="header">
+    <div class="container header-container">
+      <div class="logo" tabindex="0">AURA<span>LIVING</span></div>
+      <nav id="nav-menu" class="nav-menu" role="navigation" aria-label="Menu chính">
+        <ul>
+          <li><a href="#hero" tabindex="0">Trang chủ</a></li>
+          <li><a href="#categories" tabindex="0">Danh mục</a></li>
+          <li><a href="#featured-products" tabindex="0">Sản phẩm nổi bật</a></li>
+          <li><a href="#about" tabindex="0">Giới thiệu</a></li>
+          <li><a href="#contact" tabindex="0">Liên hệ</a></li>
+        </ul>
+      </nav>
+      <button id="burger" aria-label="Mở menu" aria-expanded="false" aria-controls="nav-menu">
+        <span class="burger-bar"></span>
+        <span class="burger-bar"></span>
+        <span class="burger-bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <section id="hero" class="hero-section" aria-label="Banner trang chủ">
+    <div class="container hero-content">
+      <h1>Nâng tầm không gian sống</h1>
+      <p>Phong cách AURA LIVING - Nội thất tinh tế, chất lượng, đậm dấu ấn cá nhân</p>
+      <div class="hero-cta">
+        <a href="#categories" class="btn-primary" tabindex="0">Xem bộ sưu tập</a>
+        <a href="#contact" class="btn-secondary" tabindex="0">Liên hệ tư vấn</a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <!-- Danh mục sản phẩm -->
+    <section id="categories" class="section categories-section" aria-label="Danh mục sản phẩm">
+      <h2 class="section-title">Danh Mục Nội Thất</h2>
+      <div class="grid-container">
+        <article class="category-card" tabindex="0" data-category="sofa">
+          <img src="https://images.unsplash.com/photo-1582582494709-a1caa4746d48?auto=format&fit=crop&w=400&q=80" alt="Sofa hiện đại" />
+          <div class="category-info">
+            <h3>Sofa, Tủ, Ghế</h3>
+            <p>Chất liệu cao cấp - Thiết kế hiện đại, tinh giản phù hợp mọi không gian phòng khách.</p>
+            <p class="price">Giá từ: 7.000.000 VNĐ</p>
+            <button class="btn-detail">Xem chi tiết</button>
+          </div>
+        </article>
+        <article class="category-card" tabindex="0" data-category="ban-an">
+          <img src="https://images.unsplash.com/photo-1493666438817-866a91353ca9?auto=format&fit=crop&w=400&q=80" alt="Bàn ăn gỗ" />
+          <div class="category-info">
+            <h3>Bàn Ăn</h3>
+            <p>Bàn ăn gỗ tự nhiên, bền đẹp, phù hợp căn bếp và phòng ăn sang trọng.</p>
+            <p class="price">Giá từ: 6.000.000 VNĐ</p>
+            <button class="btn-detail">Xem chi tiết</button>
+          </div>
+        </article>
+        <article class="category-card" tabindex="0" data-category="giuong-ngu">
+          <img src="https://images.unsplash.com/photo-1556911073-52527ac437f5?auto=format&fit=crop&w=400&q=80" alt="Giường ngủ gỗ" />
+          <div class="category-info">
+            <h3>Giường Ngủ</h3>
+            <p>Giường ngủ hiện đại, đa dạng kích thước, mang tới giấc ngủ êm ái và phong cách phòng ngủ đẳng cấp.</p>
+            <p class="price">Giá từ: 8.500.000 VNĐ</p>
+            <button class="btn-detail">Xem chi tiết</button>
+          </div>
+        </article>
+        <article class="category-card" tabindex="0" data-category="den-trang-tri">
+          <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=400&q=80" alt="Đèn trang trí sang trọng" />
+          <div class="category-info">
+            <h3>Đèn Trang Trí</h3>
+            <p>Đèn chiếu sáng nghệ thuật, tạo điểm nhấn lung linh cho không gian nội thất.</p>
+            <p class="price">Giá từ: 1.500.000 VNĐ</p>
+            <button class="btn-detail">Xem chi tiết</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Sản phẩm nổi bật -->
+    <section id="featured-products" class="section featured-products-section" aria-label="Sản phẩm nổi bật">
+      <h2 class="section-title">Sản Phẩm Nổi Bật</h2>
+      <div class="slider" aria-live="polite" aria-atomic="true">
+        <button class="slider-nav prev" aria-label="Sản phẩm trước">&#10094;</button>
+        <div class="slider-track">
+          <article class="product-card" tabindex="0">
+            <img src="https://images.unsplash.com/photo-1600585154602-cf7cfe189515?auto=format&fit=crop&w=400&q=80" alt="Ghế sofa xám hiện đại" />
+            <h3>Ghế Sofa Hiện Đại</h3>
+            <p>Thoải mái cùng thiết kế tinh giản, phù hợp mọi phòng khách.</p>
+          </article>
+          <article class="product-card" tabindex="0">
+            <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=400&q=80" alt="Bàn làm việc gỗ tự nhiên" />
+            <h3>Bàn Làm Việc Gỗ</h3>
+            <p>Sang trọng, bền bỉ, tối ưu không gian làm việc.</p>
+          </article>
+          <article class="product-card" tabindex="0">
+            <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=400&q=80" alt="Tủ sách phong cách tối giản" />
+            <h3>Tủ Sách Tối Giản</h3>
+            <p>Giữ gọn gàng và nổi bật không gian tiếp khách.</p>
+          </article>
+        </div>
+        <button class="slider-nav next" aria-label="Sản phẩm tiếp theo">&#10095;</button>
+      </div>
+    </section>
+
+    <!-- Giới thiệu -->
+    <section id="about" class="section about-section" aria-label="Giới thiệu AURA LIVING">
+      <h2 class="section-title">Về AURA LIVING</h2>
+      <div class="about-content">
+        <article>
+          <h3>AURA LIVING là ai?</h3>
+          <p>AURA LIVING là thương hiệu nội thất cao cấp, chuyên thiết kế và sản xuất các sản phẩm nội thất chất lượng, mang phong cách hiện đại và gần gũi thiên nhiên.</p>
+        </article>
+        <article>
+          <h3>Phong cách thiết kế</h3>
+          <p>Tập trung vào sự tối giản, tinh tế cùng chất liệu tự nhiên giúp mỗi sản phẩm là một tác phẩm nghệ thuật, nâng tầm không gian sống của bạn.</p>
+        </article>
+        <article>
+          <h3>Cam kết chất lượng</h3>
+          <p>Chúng tôi cam kết sử dụng nguyên vật liệu bền vững, quy trình sản xuất đạt chuẩn và dịch vụ chăm sóc khách hàng tận tâm.</p>
+        </article>
+      </div>
+      <figure class="showroom-photo">
+        <img src="https://images.unsplash.com/photo-1556911073-52527ac437f5?auto=format&fit=crop&w=1200&q=90" alt="Ảnh showroom nội thất AURA LIVING" />
+        <figcaption>Showroom và xưởng sản xuất hiện đại của AURA LIVING</figcaption>
+      </figure>
+    </section>
+
+    <!-- Form liên hệ -->
+    <section id="contact" class="section contact-section" aria-label="Liên hệ với AURA LIVING">
+      <h2 class="section-title">Liên Hệ Với Chúng Tôi</h2>
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <p><strong>Địa chỉ:</strong> Số 123 Đường Lê Lợi, Quận 1, TP. Hồ Chí Minh</p>
+          <p><strong>Hotline:</strong> <a href="tel:+84987654321">0987 654 321</a></p>
+          <p><strong>Zalo / Facebook:</strong> <a href="https://zalo.me/0987654321" target="_blank" rel="noopener">Zalo</a> | <a href="https://facebook.com/auraliving" target="_blank" rel="noopener">Facebook</a></p>
+          <div class="map-container" aria-label="Bản đồ Google Maps">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.005361295586!2d106.69531711526065!3d10.776929461838175!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752f308f802e6f%3A0xd55fdc8a0e7ec08c!2zMTIzIMSQxrDhu51uZyBMw6FuIEzFkcOqLCBRdeG7kWMgMSwgVGjDoG4gTmfEvg!5e0!3m2!1svi!2s!4v1687300000000" width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Bản đồ địa chỉ nội thất AURA LIVING"></iframe>
+          </div>
+        </div>
+        <form id="contact-form" novalidate>
+          <label for="fullname">Họ và tên <span aria-hidden="true">*</span></label>
+          <input type="text" id="fullname" name="fullname" placeholder="Nhập họ và tên" required aria-required="true" />
+          <span class="error-message" id="error-fullname" aria-live="assertive"></span>
+
+          <label for="email">Email <span aria-hidden="true">*</span></label>
+          <input type="email" id="email" name="email" placeholder="Nhập email" required aria-required="true" />
+          <span class="error-message" id="error-email" aria-live="assertive"></span>
+
+          <label for="message">Lời nhắn</label>
+          <textarea id="message" name="message" rows="4" placeholder="Nhập lời nhắn (tùy chọn)"></textarea>
+
+          <button type="submit" class="btn-primary" aria-label="Gửi thông tin liên hệ">Gửi liên hệ</button>
+          <div id="form-result" role="alert" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-container">
+      <p>&copy; 2024 AURA LIVING - Nội thất cao cấp đậm chất nghệ thuật</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
